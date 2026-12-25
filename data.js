@@ -12,49 +12,59 @@ const data = [
         source: 'https://en.wikipedia.org/wiki/Pando_(tree)'
     },
     {
-        img: '',
+        img: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Antikythera_Fragment_A_%28Front%29.webp/250px-Antikythera_Fragment_A_%28Front%29.webp?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail',
         title: 'Computer existed over 2000+ years ago.',
-        fact: ''
+        fact: 'The Antikythera mechanism was an ancient Greek mechanical computer capable of predicting eclipses and astronomical positions decades in advance.',
+        source:'https://en.wikipedia.org/wiki/Antikythera_mechanism'
     },
     {
-        img: '',
+        img: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Elysia_clarki_digestive_tubule_cell.png/330px-Elysia_clarki_digestive_tubule_cell.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail',
         title: 'An animal can make food from the sunlight (like the plant).',
-        fact: ''
+        fact: 'A sea slug called Elysia chlorotica can retain chloroplasts from the algae it eats and use them for photosynthesis.',
+        source:'https://en.wikipedia.org/wiki/Kleptoplasty'
     },
     {
-        img: '',
+        img: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Erasto_Mpemba_%281963%29.jpg/250px-Erasto_Mpemba_%281963%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail',
         title: 'Hot water can somtimes freeze faster then the cold.',
-        fact: ''
+        fact: 'This strange phenomenon is called the Mpemba effect. It occurs under certain experimental conditions, although its explanation remains debated.',
+        source:'https://en.wikipedia.org/wiki/Mpemba_effect'
     },
 
     {
-        img: '',
+        img: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Oxford_Electric_Bell.jpg/250px-Oxford_Electric_Bell.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail',
         title: 'A Battery has been working since 1840.',
-        fact: ''
+        fact: 'The Oxford Electric Bell has been ringing almost continuously for over 180 years, producing approximately 10 billion rings using its original batteries.',
+        source:'https://en.wikipedia.org/wiki/Oxford_Electric_Bell'
     },
 
     {
-        img: '',
+        img: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/HaskellFreeLibraryandOperaHouse.JPG/330px-HaskellFreeLibraryandOperaHouse.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail',
         title: 'A theatre exists in two contries at once',
-        fact: ''
+        fact: 'The Haskell Opera House was deliberately constructed across an international border. Its stage is in Canada, while many audience seats are in the United States.',
+        source:'https://en.wikipedia.org/wiki/Haskell_Free_Library_and_Opera_House'
     },
 
     {
-        img: '',
+        img: 'https://upload.wikimedia.org/wikipedia/commons/9/96/LocationNauru.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled',
         title: 'There is a country without an offical capital',
-        fact: ''
+        fact: 'Nauru, a small island nation in the Pacific Ocean, has no officially designated capital city. Yaren serves as its unofficial capital.',
+        source:'https://en.wikipedia.org/wiki/Outline_of_Nauru'
     },
 
     {
-        img: '',
+        img: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Bloop.jpg/250px-Bloop.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail',
         title: 'A mysterious ocean sound was mistaken for giant creator',
-        fact: ''
+        fact: 'In 1997, scientists recorded an extremely powerful underwater sound called the Bloop. Some initially suspected an unknown marine animal, but researchers later attributed it to cracking icebergs.',
+        source:'https://en.wikipedia.org/wiki/Bloop'
     },
 
     {
-        img: '',
+        img: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/The_silent_highwayman.jpg/500px-The_silent_highwayman.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail',
         title: 'London once smelled so bad even the parliament takes the affects.',
-        fact: ''
+        fact: 'In 1858, sewage in the River Thames produced such a terrible smell that Parliaments curtains were treated with chloride of lime to mask the odour. The event became known as the Great Stink.',
+        source:'https://en.wikipedia.org/wiki/Great_Stink'
     },
 
 ]
+
+export default data
