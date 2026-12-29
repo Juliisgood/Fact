@@ -1,6 +1,6 @@
 import data from "./data.js";
 
-let count = 1;
+let count = 0;
 
 
 const img = document.getElementById('img')
@@ -33,6 +33,7 @@ const timerId = setInterval(() => {
     img.src = data[count].img
     title.innerText = data[count].title
     fact.innerText = data[count].fact
+    source.href = data[count].source
 
    
 
